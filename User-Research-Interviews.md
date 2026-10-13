@@ -1,8 +1,47 @@
-We ran two rounds of semi-structured interviews with people who play multiplayer games with friends. Each round was analysed with an affinity map. The first round changed our understanding of the problem; the second round produced the three themes that the prototype is built on.
+We ran two rounds of semi-structured interviews with people who play multiplayer games with friends. Each round was analysed with an affinity map.
+
+Round 2 is shown first because the final design is built on it: its three themes became the three tools. Round 1 is the earlier exploration that led us to change the topic.
 
 Full transcripts stay in the repository and are linked at the end of each section. This page gives the findings.
 
-## Round 1: gaming habits and stopping
+## Round 2: social compliance in gaming groups (basis of the final design)
+
+**Focus.** By this round the project had moved from game addiction to social compliance; how that happened is described under [Round 1](#round-1-gaming-habits-and-stopping-earlier-exploration) below. The interviews asked about real experiences of playing multiplayer games with friends: who decides, how people comment on each other's play, and what happens when someone wants to stop or refuse. The design of this round is recorded in [Meeting 6](Stand-up-and-Meeting-Records#meeting-6-second-round-user-research-design).
+
+**Participants.** Four interviews. The dated recordings in the repository are from 13–14 September.
+
+### Themes
+
+![Affinity map of the second interview round](images/affinity-map-round-2.jpg)
+
+| Theme | Example quotes |
+|---|---|
+| The power to decide | “Yeah, when we got a different decision, that's just who got the most influence, the person make the final decision, yeah.” — Interview 3<br>“Maybe the person who organized the session or probably the people who have more influence in the group. Oh, yeah.” — Interview 4 |
+| The power to evaluate | “Yeah, when we finish one round and my teammate make a mistake, I will also talk straight to point where he can do better or where he make a mistake and how to change, yeah.” — Interview 3<br>“I think joking about the game is fun, but attacking someone personally is not good and it's different.” — Interview 4 |
+| The power to say no | “Umm, yeah, sometimes I'm already thinking about stopping, but my friends are still having fun so they will say yeah come on, come on, one, one more game.” — Interview 2<br>“It feels a little strange to just leave without saying anything. So mostly everyone would like to say something if they will quit.” — Interview 4 |
+
+### Design opportunity
+
+> 1. Group decisions are often shaped by players with stronger opinions, higher skill levels, or greater social influence, while the opinions of less influential players may be overlooked.
+> 2. Some players feel comfortable evaluating others, while others hold back because they don't want to create discomfort or disrupt the social atmosphere.
+> 3. Players may have the ability to refuse or leave, but social pressure, team dependence, and the need to explain themselves can make saying no uncomfortable.
+
+### From themes to tools
+
+Each theme became one tool in the prototype. How the team got from one to the other is recorded in [Meeting 7](Stand-up-and-Meeting-Records#meeting-7-affinity-diagramming--feature-ideation).
+
+| Theme | Tool |
+|---|---|
+| The power to decide | Random Pick |
+| The power to evaluate | Trait Picker |
+| The power to say no | Excuse Generator |
+
+### Source material
+
+- Affinity map V2.0: [PDF](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round2/Data%20Analysis%20through%20Affinity%20Map.pdf)
+- Transcripts: [interview 1](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round2/interview_1_r2.txt), [2](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round2/interview_2_r2.txt), [3](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round2/interview_3_r2.docx), [4](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round2/interview_4_r2.docx)
+
+## Round 1: gaming habits and stopping (earlier exploration)
 
 **Focus.** Our starting topic was excessive gameplay. The interview guide moved from general gaming routines towards how sessions end and what makes stopping hard (see [Meeting 3](Stand-up-and-Meeting-Records#meeting-3-interview-protocol-design)).
 
@@ -26,7 +65,7 @@ Full transcripts stay in the repository and are linked at the end of each sectio
 
 > Since stopping is really a group decision, not an individual one, the opportunity isn't building tools that try to boost individual self-control, since those have mostly failed. It's about turning stopping from something one person has to fight social pressure to do, into something the group agrees on together.
 
-This is where the project turned from individual self-control to what happens between players. The synthesis is recorded in [Meeting 4](Stand-up-and-Meeting-Records#meeting-4-findings-analysis--pitch-preparation), and the change of domain from game addiction to social compliance, made after tutor feedback, in [Meeting 5](Stand-up-and-Meeting-Records#meeting-5-concept-correction--domain-pivot).
+This is where the project turned from individual self-control to what happens between players. The synthesis is recorded in [Meeting 4](Stand-up-and-Meeting-Records#meeting-4-findings-analysis--pitch-preparation), and the change of domain from game addiction to social compliance, made after tutor feedback, in [Meeting 5](Stand-up-and-Meeting-Records#meeting-5-concept-correction--domain-pivot). Round 2, above, was designed to study that new topic directly.
 
 ### Interview guide
 
@@ -75,42 +114,5 @@ Hi! We're doing a small research project about video gaming habits. Could you he
 - Affinity map: [PDF](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round1/Data%20Analysis%20through%20Affinity%20Map.pdf)
 - Interview guide: [docx](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round2/DECO3500%20Interview%20Questions.docx)
 - Transcripts: [interviews 1–4](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round1/Interview1-4_Kiki.md), [5](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round1/interview5.txt), [6](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round1/interview6.txt), [9](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round1/interview9.txt), [10](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round1/interview10.txt). Transcripts for interviews 7 and 8 are not in the repository; their quotes appear on the affinity map.
-
-## Round 2: social compliance in gaming groups
-
-**Focus.** After the pivot, the second round asked about real experiences of playing multiplayer games with friends: who decides, how people comment on each other's play, and what happens when someone wants to stop or refuse. The design of this round is recorded in [Meeting 6](Stand-up-and-Meeting-Records#meeting-6-second-round-user-research-design).
-
-**Participants.** Four interviews. The dated recordings in the repository are from 13–14 September.
-
-### Themes
-
-![Affinity map of the second interview round](images/affinity-map-round-2.jpg)
-
-| Theme | Example quotes |
-|---|---|
-| The power to decide | “Yeah, when we got a different decision, that's just who got the most influence, the person make the final decision, yeah.” — Interview 3<br>“Maybe the person who organized the session or probably the people who have more influence in the group. Oh, yeah.” — Interview 4 |
-| The power to evaluate | “Yeah, when we finish one round and my teammate make a mistake, I will also talk straight to point where he can do better or where he make a mistake and how to change, yeah.” — Interview 3<br>“I think joking about the game is fun, but attacking someone personally is not good and it's different.” — Interview 4 |
-| The power to say no | “Umm, yeah, sometimes I'm already thinking about stopping, but my friends are still having fun so they will say yeah come on, come on, one, one more game.” — Interview 2<br>“It feels a little strange to just leave without saying anything. So mostly everyone would like to say something if they will quit.” — Interview 4 |
-
-### Design opportunity
-
-> 1. Group decisions are often shaped by players with stronger opinions, higher skill levels, or greater social influence, while the opinions of less influential players may be overlooked.
-> 2. Some players feel comfortable evaluating others, while others hold back because they don't want to create discomfort or disrupt the social atmosphere.
-> 3. Players may have the ability to refuse or leave, but social pressure, team dependence, and the need to explain themselves can make saying no uncomfortable.
-
-### From themes to tools
-
-Each theme became one tool in the prototype. How the team got from one to the other is recorded in [Meeting 7](Stand-up-and-Meeting-Records#meeting-7-affinity-diagramming--feature-ideation).
-
-| Theme | Tool |
-|---|---|
-| The power to decide | Random Pick |
-| The power to evaluate | Trait Picker |
-| The power to say no | Excuse Generator |
-
-### Source material
-
-- Affinity map V2.0: [PDF](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round2/Data%20Analysis%20through%20Affinity%20Map.pdf)
-- Transcripts: [interview 1](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round2/interview_1_r2.txt), [2](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round2/interview_2_r2.txt), [3](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round2/interview_3_r2.docx), [4](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round2/interview_4_r2.docx)
 
 The literature behind both rounds is on the [Literature Research](Literature-Research) page.
