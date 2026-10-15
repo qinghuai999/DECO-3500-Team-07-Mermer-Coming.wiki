@@ -26,6 +26,7 @@ To try the prototype, see the [repository README](https://github.com/qinghuai999
 ## Exhibition
 
 - [Poster (PDF)](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/05-Visual%20Material/Pally%20Exhibition%20Poster%20Final.pdf)
+- Pamphlet: [outside](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/05-Visual%20Material/Pamphlet-outside.pdf) and [inside](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/05-Visual%20Material/Pamphlet-inside.pdf) (PDF)
 
 ## In progress
 
@@ -34,4 +35,4 @@ These pages are being written and will be linked here:
 - Design Process Overview
 - Ethical Considerations
 - Week 9 stand-up
-- Pitch and promotional material
+- Pitch
