@@ -33,5 +33,5 @@ To try the prototype, see the [repository README](https://github.com/qinghuai999
 These pages are being written and will be linked here:
 
 - Design Process Overview
-- [Ethical Considerations](Ethical Considerations)
+- Ethical Considerations
 - Week 9 stand-up
