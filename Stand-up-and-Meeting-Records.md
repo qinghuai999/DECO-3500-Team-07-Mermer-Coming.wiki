@@ -135,7 +135,7 @@ Elsie's analysis suggested that Pally's most promising role is as a **neutral so
 | **Kiki**    | **Code adjustments**     | Continue refining Pally's functionality and address feasible prototype issues before the exhibition. |
 | **Jeric**   | **Poster design**        | Prepare the exhibition poster, communicating the problem space, design opportunity, three features, and key user findings. |
 | **Ping**    | **Pamphlet design**      | Design a concise pamphlet that introduces Pally and explains the three features in an accessible, visually consistent format. |
-| **Arthur**  | **Final testing**        | Check the latest prototype flows and report any remaining issues that could affect the exhibition demonstration. |
+| **Arthur**  | **Heuristic Evaluation**        | Conduct the heuristic evaluation with 2 experts to define the system border, and checking any usuability issue with the final version of the prototype. |
 | **Elsie**   | **GitHub documentation** | Organise the repository and Wiki documentation, check page structure and links, and ensure that project research, evaluation, and process records are easy to find. |
 
 The exhibition materials will be aligned with the current project direction: **Pally is a Discord bot that explores social compliance through three playful interactions — Random Pick, Trait Picker, and Excuse Generator**. To avoid overclaiming the results, the presentation should reflect both positive evaluation findings and remaining limitations.
