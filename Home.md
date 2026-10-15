@@ -20,6 +20,12 @@ To try the prototype, see the [repository README](https://github.com/qinghuai999
 | Evaluation | [User Testing Plan](User-Testing-Plan) | Objectives, scenarios, observation and coding method |
 | Evaluation | [User Testing Findings](User-Testing-Findings) | Thematic analysis of the testing session and interviews |
 | Evaluation | [Groupware Heuristics Evaluation](Groupware-Heuristics-Evaluation) | Three observers' coding of the session with and without Pally |
+| Evaluation | [Heuristic Evaluation Plan](Heuristic-Evaluation-Plan) | How two experts inspected Pally against Nielsen's ten heuristics |
+| Evaluation | [Heuristic Evaluation Results](Heuristic-Evaluation-Results) | Seven improvement items with severity ratings, evidence and recommendations |
+
+## Exhibition
+
+- [Poster (PDF)](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/05-Visual%20Material/Pally%20Exhibition%20Poster%20Final.pdf)
 
 ## In progress
 
@@ -28,4 +34,4 @@ These pages are being written and will be linked here:
 - Design Process Overview
 - Ethical Considerations
 - Week 9 stand-up
-- Poster, pitch and promotional material
+- Pitch and promotional material

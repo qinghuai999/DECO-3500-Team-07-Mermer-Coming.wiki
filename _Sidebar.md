@@ -17,3 +17,5 @@
 - [User Testing Plan](User-Testing-Plan)
 - [User Testing Findings](User-Testing-Findings)
 - [Groupware Heuristics Evaluation](Groupware-Heuristics-Evaluation)
+- [Heuristic Evaluation Plan](Heuristic-Evaluation-Plan)
+- [Heuristic Evaluation Results](Heuristic-Evaluation-Results)
