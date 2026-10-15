@@ -102,3 +102,42 @@ Figma Link for Affinity Diagram: https://www.figma.com/design/bkTerRvEpQk8kcDHnV
 
 * **Future Plans:** 
   The team will execute the planned user evaluation sessions and synthesize the qualitative interview and observation data. Based on these findings, we will iteratively refine and polish the current prototype while exploring the implementation of secondary, nice-to-have features for subsequent iterations.
+
+## Meeting 9: User Testing Review & Findings Analysis
+
+**Goal:** The primary objective of this meeting was to review the completed user testing of Pally, compare group interactions with and without the prototype, and identify the main findings that should guide further development. The team also clarified each member's contribution to the evaluation stage.
+
+**Decisions:** We recruited **three participants** to test the prototype in multiplayer gaming scenarios. The evaluation compared **Session A (Discord interaction without Pally)** with **Session B (interaction using Pally)**, followed by participant interviews. **Ping, Arthur, and Jeric** observed the sessions and documented group interaction using the **Groupware Heuristics** framework. **Elsie** reviewed the testing evidence and interview responses, then organised the findings into a thematic analysis. Meanwhile, **Kiki** continued refining the bot's code and functionality.
+
+The analysis identified four main themes:
+
+1. **Decision-making power:** More vocal members tended to influence decisions in the baseline session. **Random Pick** gave a quieter member a temporary opportunity to decide, although existing group influence did not disappear.
+2. **Anonymous expression:** **Trait Picker** made feedback easier for some participants, but members of a familiar group could still sometimes infer who had submitted a comment. Randomly selected evaluation targets were not always relevant to what players wanted to say.
+3. **Leaving as negotiation:** **Excuse Generator** made the intention to leave more visible, but teammates could still ask the player to continue. It functioned more as a playful exit signal than a guaranteed way to leave.
+4. **Relationship context:** Participants differed in whether the tools felt more useful with close friends or less familiar teammates, showing that existing group norms influenced the experience.
+
+Elsie's analysis suggested that Pally's most promising role is as a **neutral social mediator**: it can change how players communicate, give feedback, and make decisions, but it does not automatically remove social pressure or unequal influence.
+
+**Future Plans:** The team will use the findings to guide prototype refinement. **Kiki** will continue code adjustments, focusing on functionality and interaction issues raised during evaluation. The observers' records and **Elsie's** thematic analysis will be kept in the GitHub documentation to support design decisions. We will then prepare for final testing and the exhibition.
+
+**Supporting documentation:** [[User Testing Plan]] · [[User Testing Findings]] · [[Groupware Heuristics Evaluation]]
+
+## Meeting 10: Exhibition Preparation & Task Allocation
+
+**Goal:** The purpose of this meeting was to coordinate the final preparation for the DECO3500 exhibition, clarify individual responsibilities, and ensure that the prototype, visual materials, testing, and project documentation would be ready for presentation.
+
+**Decisions:** The team confirmed the following division of work for the period before the exhibition:
+
+| Team Member | Responsibility           | Main Tasks                                                   |
+| ----------- | ------------------------ | ------------------------------------------------------------ |
+| **Kiki**    | **Code adjustments**     | Continue refining Pally's functionality and address feasible prototype issues before the exhibition. |
+| **Jeric**   | **Poster design**        | Prepare the exhibition poster, communicating the problem space, design opportunity, three features, and key user findings. |
+| **Ping**    | **Pamphlet design**      | Design a concise pamphlet that introduces Pally and explains the three features in an accessible, visually consistent format. |
+| **Arthur**  | **Final testing**        | Check the latest prototype flows and report any remaining issues that could affect the exhibition demonstration. |
+| **Elsie**   | **GitHub documentation** | Organise the repository and Wiki documentation, check page structure and links, and ensure that project research, evaluation, and process records are easy to find. |
+
+The exhibition materials will be aligned with the current project direction: **Pally is a Discord bot that explores social compliance through three playful interactions — Random Pick, Trait Picker, and Excuse Generator**. To avoid overclaiming the results, the presentation should reflect both positive evaluation findings and remaining limitations.
+
+**Future Plans:** Each member will complete their assigned work and share it with the team for a final review before the exhibition. **Kiki and Arthur** will coordinate on any issues found during final testing. **Jeric and Ping** will check the consistency of the poster and pamphlet. **Elsie** will organise the GitHub materials and verify links to the existing Wiki pages. The team will then complete a final check of the demonstration flow, visual materials, and documentation.
+
+**Relevant Wiki pages:** [[Prototype]] · [[User Testing Findings]] · [[Heuristic Evaluation Results]] · [[Stand-up and Meeting Records]]
