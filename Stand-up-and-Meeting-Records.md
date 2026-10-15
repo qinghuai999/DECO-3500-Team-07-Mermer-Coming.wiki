@@ -10,6 +10,8 @@ Records of the team's internal meetings, in order. Each record gives the goal of
 6. Second-Round User Research Design
 7. Affinity Diagramming & Feature Ideation
 8. User Testing Protocol & Evaluation Framework
+9. User Testing Review & Findings Analysis
+10. Exhibition Preparation & Task Allocation
 
 ## Meeting 1: Domain Selection
 
