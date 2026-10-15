@@ -35,4 +35,3 @@ These pages are being written and will be linked here:
 - Design Process Overview
 - Ethical Considerations
 - Week 9 stand-up
-- Pitch
