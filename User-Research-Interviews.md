@@ -112,7 +112,7 @@ Hi! We're doing a small research project about video gaming habits. Could you he
 ### Source material
 
 - Affinity map: [PDF](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round1/Data%20Analysis%20through%20Affinity%20Map.pdf)
-- Interview guide: [docx](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round2/DECO3500%20Interview%20Questions.docx)
+- Interview guide: [docx](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round1/DECO3500%20Interview%20Questions.docx)
 - Transcripts: [interviews 1–4](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round1/Interview1-4_Kiki.md), [5](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round1/interview5.txt), [6](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round1/interview6.txt), [9](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round1/interview9.txt), [10](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/02-Interview%20%26%20Analysis/Round1/interview10.txt). Transcripts for interviews 7 and 8 are not in the repository; their quotes appear on the affinity map.
 
 The literature behind both rounds is on the [Literature Research](Literature-Research) page.
