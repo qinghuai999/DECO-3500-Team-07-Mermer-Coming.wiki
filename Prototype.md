@@ -1,4 +1,4 @@
-The prototype is **Pally**, a Discord bot with three tools: Random Pick, Trait Picker and Excuse Generator. It is a live bot that several people use at once with their own Discord accounts. In Discord it appears under the name **Mermer2.0**.
+The prototype is **Pally**, a Discord bot with three tools: Random Pick, Trait Picker and Excuse Generator. It is a live bot that several people use at once with their own Discord accounts. In Discord it appears under the name **Pally**, and all three tools are used in the chat of the **Game** voice channel.
 
 ## Try it
 
