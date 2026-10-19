@@ -22,6 +22,7 @@ To try the prototype, see the [repository README](https://github.com/qinghuai999
 | Evaluation | [Groupware Heuristics Evaluation](Groupware-Heuristics-Evaluation) | Three observers' coding of the session with and without Pally |
 | Evaluation | [Heuristic Evaluation Plan](Heuristic-Evaluation-Plan) | How two experts inspected Pally against Nielsen's ten heuristics |
 | Evaluation | [Heuristic Evaluation Results](Heuristic-Evaluation-Results) | Seven improvement items with severity ratings, evidence and recommendations |
+| Ethics | [Ethical Considerations](Ethical-Considerations) | Ethical risks, existing safeguards and remaining limitations, assessed with the Ethical Disclaimer framework |
 
 ## Exhibition
 
@@ -30,8 +31,6 @@ To try the prototype, see the [repository README](https://github.com/qinghuai999
 
 ## In progress
 
-These pages are being written and will be linked here:
+This page is being written and will be linked here:
 
 - Design Process Overview
-- Ethical Considerations
-- Week 9 stand-up

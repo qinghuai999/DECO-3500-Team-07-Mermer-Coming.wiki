@@ -19,3 +19,6 @@
 - [Groupware Heuristics Evaluation](Groupware-Heuristics-Evaluation)
 - [Heuristic Evaluation Plan](Heuristic-Evaluation-Plan)
 - [Heuristic Evaluation Results](Heuristic-Evaluation-Results)
+
+**Ethics**
+- [Ethical Considerations](Ethical-Considerations)

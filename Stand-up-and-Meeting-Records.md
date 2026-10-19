@@ -122,7 +122,7 @@ Elsie's analysis suggested that Pally's most promising role is as a **neutral so
 
 **Future Plans:** The team will use the findings to guide prototype refinement. **Kiki** will continue code adjustments, focusing on functionality and interaction issues raised during evaluation. The observers' records and **Elsie's** thematic analysis will be kept in the GitHub documentation to support design decisions. We will then prepare for final testing and the exhibition.
 
-**Supporting documentation:** [[User Testing Plan]] · [[User Testing Findings]] · [[Groupware Heuristics Evaluation]]
+**Supporting documentation:** [User Testing Plan](User-Testing-Plan) · [User Testing Findings](User-Testing-Findings) · [Groupware Heuristics Evaluation](Groupware-Heuristics-Evaluation)
 
 ## Meeting 10: Exhibition Preparation & Task Allocation
 
@@ -130,16 +130,16 @@ Elsie's analysis suggested that Pally's most promising role is as a **neutral so
 
 **Decisions:** The team confirmed the following division of work for the period before the exhibition:
 
-| Team Member | Responsibility           | Main Tasks                                                   |
-| ----------- | ------------------------ | ------------------------------------------------------------ |
-| **Kiki**    | **Code adjustments**     | Continue refining Pally's functionality and address feasible prototype issues before the exhibition. |
-| **Jeric**   | **Poster design**        | Prepare the exhibition poster, communicating the problem space, design opportunity, three features, and key user findings. |
-| **Ping**    | **Pamphlet design**      | Design a concise pamphlet that introduces Pally and explains the three features in an accessible, visually consistent format. |
-| **Arthur**  | **Heuristic Evaluation**        | Conduct the heuristic evaluation with 2 experts to define the system border, and checking any usuability issue with the final version of the prototype. |
-| **Elsie**   | **GitHub documentation** | Organise the repository and Wiki documentation, check page structure and links, and ensure that project research, evaluation, and process records are easy to find. |
+| Team Member | Responsibility | Main Tasks |
+|---|---|---|
+| Kiki | Code adjustments | Continue refining Pally's functionality and address feasible prototype issues before the exhibition. |
+| Jeric | Poster design | Prepare the exhibition poster, communicating the problem space, design opportunity, three features, and key user findings. |
+| Ping | Pamphlet design | Design a concise pamphlet that introduces Pally and explains the three features in an accessible, visually consistent format. |
+| Arthur | Heuristic Evaluation | Conduct the heuristic evaluation with 2 experts to define the system border, and checking any usuability issue with the final version of the prototype. |
+| Elsie | GitHub documentation | Organise the repository and Wiki documentation, check page structure and links, and ensure that project research, evaluation, and process records are easy to find. |
 
 The exhibition materials will be aligned with the current project direction: **Pally is a Discord bot that explores social compliance through three playful interactions — Random Pick, Trait Picker, and Excuse Generator**. To avoid overclaiming the results, the presentation should reflect both positive evaluation findings and remaining limitations.
 
 **Future Plans:** Each member will complete their assigned work and share it with the team for a final review before the exhibition. **Kiki and Arthur** will coordinate on any issues found during final testing. **Jeric and Ping** will check the consistency of the poster and pamphlet. **Elsie** will organise the GitHub materials and verify links to the existing Wiki pages. The team will then complete a final check of the demonstration flow, visual materials, and documentation.
 
-**Relevant Wiki pages:** [[Prototype]] · [[User Testing Findings]] · [[Heuristic Evaluation Results]] · [[Stand-up and Meeting Records]]
+**Relevant Wiki pages:** [Prototype](Prototype) · [User Testing Findings](User-Testing-Findings) · [Heuristic Evaluation Results](Heuristic-Evaluation-Results) · [Stand-up and Meeting Records](Stand-up-and-Meeting-Records)
