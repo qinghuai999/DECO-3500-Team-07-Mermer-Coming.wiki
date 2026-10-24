@@ -1,5 +1,7 @@
 **[Home](Home)**
 
+**[Design Process Overview](Design-Process-Overview)**
+
 **Team and process**
 - [Team Charter](Team-Charter)
 - [Stand-up and Meeting Records](Stand-up-and-Meeting-Records)

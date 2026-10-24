@@ -10,6 +10,7 @@ To try the prototype, see the [repository README](https://github.com/qinghuai999
 
 | Stage | Page | What it contains |
 |---|---|---|
+| Overview | [Design Process Overview](Design-Process-Overview) | The whole project in one page: research, design, prototype, evaluation, limitations and who did what |
 | Team | [Team Charter](Team-Charter) | Members, responsibilities, communication and conflict plans |
 | Process | [Stand-up and Meeting Records](Stand-up-and-Meeting-Records) | Goal, decisions and next steps of each team meeting |
 | Research | [Literature Research](Literature-Research) | The literature behind the project and the questions it raised |
@@ -29,8 +30,3 @@ To try the prototype, see the [repository README](https://github.com/qinghuai999
 - [Poster (PDF)](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/05-Visual%20Material/Pally%20Exhibition%20Poster%20Final.pdf)
 - Pamphlet: [outside](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/05-Visual%20Material/Pamphlet-outside.pdf) and [inside](https://github.com/qinghuai999/DECO-3500-Team-07-Mermer-Coming/blob/main/Team%20Document/05-Visual%20Material/Pamphlet-inside.pdf) (PDF)
 
-## In progress
-
-This page is being written and will be linked here:
-
-- Design Process Overview
